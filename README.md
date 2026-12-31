@@ -16,8 +16,4 @@ Welcome to my GitHub! I am a mathematician with a strong passion for turning com
 - **Data Visualization:** Plotly, Matplotlib, Seaborn
 - **Skills:** Signal Processing, Mathematical Modeling, Data Cleaning, Logical Problem Solving
 
-### 📫 Let's Connect
-I am currently looking for Junior Data Analyst and Data Scientist opportunities, as well as programs that bridge the gap between advanced mathematics and AI in the business world. 
 
-- **LinkedIn:** https://www.linkedin.com/in/mherasric
-- **Email:** mherasric@gmail.com
